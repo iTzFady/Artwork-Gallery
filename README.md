@@ -50,7 +50,8 @@ src/
     rooms/[code]/winners/ # Winners page
     login/                # Login page
     register/             # Register page
-    page.js               # Lobby (join/create room)
+    page.js               # Public landing page
+    lobby/page.js         # Authenticated lobby (join/create room)
     layout.js             # Root layout + theme bootstrap
     globals.css           # Tailwind + design tokens
     not-found.js          # 404 page

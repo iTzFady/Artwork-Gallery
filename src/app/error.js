@@ -17,7 +17,7 @@ export default function GlobalError({ error, reset }) {
           <button type="button" onClick={() => reset()} className="btn-primary">
             Try again
           </button>
-          <a href="/" className="btn-secondary">
+          <a href="/lobby" className="btn-secondary">
             Go to lobby
           </a>
         </div>

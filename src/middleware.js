@@ -40,17 +40,18 @@ export async function middleware(request) {
 
   const authed = await isAuthed(request);
   const isAuthPage = pathname === "/login" || pathname === "/register";
+  const isPublicPage = pathname === "/";
 
-  if (!authed && !isAuthPage) {
+  if (!authed && !isAuthPage && !isPublicPage) {
     const url = request.nextUrl.clone();
     url.pathname = "/login";
     url.searchParams.set("next", pathname);
     return NextResponse.redirect(url);
   }
 
-  if (authed && isAuthPage) {
+  if (authed && (isAuthPage || isPublicPage)) {
     const url = request.nextUrl.clone();
-    url.pathname = "/";
+    url.pathname = "/lobby";
     url.search = "";
     return NextResponse.redirect(url);
   }

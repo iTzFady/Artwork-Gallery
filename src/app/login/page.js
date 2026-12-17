@@ -16,7 +16,7 @@ export default function LoginPage() {
 function LoginForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const next = searchParams.get("next") || "/";
+  const next = searchParams.get("next") || "/lobby";
   const registered = searchParams.get("registered") === "1";
 
   const [email, setEmail] = useState("");

@@ -202,7 +202,7 @@ export default function RoomPage() {
               >
                 {joining ? "Joining..." : "Join room"}
               </button>
-              <Link href="/" className="btn-secondary">
+              <Link href="/lobby" className="btn-secondary">
                 Back to lobby
               </Link>
             </div>
@@ -217,7 +217,7 @@ export default function RoomPage() {
             </h1>
             <p className="text-[var(--text-muted)] mb-8">{error}</p>
             <div className="flex items-center justify-center gap-3">
-              <Link href="/" className="btn-primary">
+              <Link href="/lobby" className="btn-primary">
                 Back to lobby
               </Link>
               <button type="button" onClick={load} className="btn-secondary">

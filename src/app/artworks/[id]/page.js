@@ -160,7 +160,7 @@ export default function ArtworkPage() {
               Couldn&apos;t open this artwork
             </h1>
             <p className="text-[var(--text-muted)] mb-8">{error}</p>
-            <Link href="/" className="btn-primary">
+            <Link href="/lobby" className="btn-primary">
               Back to lobby
             </Link>
           </div>

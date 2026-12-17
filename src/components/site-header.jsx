@@ -39,7 +39,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--border)] bg-[color-mix(in_srgb,var(--bg)_88%,transparent)] backdrop-blur-md">
       <div className="container-shell flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-3 min-w-0">
+        <Link href="/lobby" className="flex items-center gap-3 min-w-0">
           <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--surface)] text-sm font-bold tracking-tight">
             AG
           </span>

@@ -14,7 +14,7 @@ export default function NotFound() {
           The page you’re looking for doesn’t exist or may have been moved.
         </p>
         <div className="mt-8 flex items-center justify-center gap-3">
-          <Link href="/" className="btn-primary">
+          <Link href="/lobby" className="btn-primary">
             Go to lobby
           </Link>
           <Link href="/login" className="btn-secondary">
